@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'roboto', sans-serif;
+    background-color: #246f00;
+}
+header{
+    justify-content: center;/*faz com que todos os itens sejam movidos para  o centro*/
+    display: flex;/*faz com que todos os itens sejam alinhados na mesma linha*/
+    color: #fff;
+}
+header img{
+    height: 36px;
+    margin-right: 16px;
+}
+form button, form .nomeTarefa{
+    padding: 16px 24px;
+    border: none;
+    background-color: white;
+    justify-content: center;
+    margin-left: 8px;
+}
+form button{
+    color: #fff;
+    background-color: rgb(13, 13, 103);
+    padding: 16px 24px;
+    margin-left: 16px;
+}
+.container{
+    justify-content: center;
+    }
+.tarefa-links{
+    display: flex;
+    cursor: pointer;
+    justify-content: center;
+    margin-top: 16px;
+}
+.efeito{
+    text-decoration:line-through
+}
+
